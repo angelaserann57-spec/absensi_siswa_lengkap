@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Absensi Siswa</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+</head>
+<body class="dashboard-page">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>📚 Absensi Siswa</h2>
+            <p>Sistem Informasi Akademik</p>
+        </div>
+
+        <div class="user-info">
+            <div class="user-avatar" id="userAvatar">A</div>
+            <h3 id="sidebarName">Pengguna</h3>
+            <p id="sidebarRole">ADMIN</p>
+        </div>
+
+        <nav id="sideNav"></nav>
+
+        <button class="logout-button" id="logoutBtn">
+            Keluar
+        </button>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1 id="pageTitle">Dashboard</h1>
+            <p class="date-label" id="todayLabel"></p>
+        </header>
+
+        <section id="appContent"></section>
+
+    </main>
+
+</body>
+</html>
